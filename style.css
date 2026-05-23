@@ -1,0 +1,166 @@
+/* Umumiy sahifa sozlamalari */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 20px;
+}
+
+/* Bosh sarlavha (ko'k chiziqli ramka ichida) */
+.main-title {
+    text-align: center;
+    border: 2px solid #5b7fff;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 28px;
+    color: #000;
+}
+
+.highlight {
+    color: #e3a800; /* Virtual Zooparkga so'zi sariq-to'q sariq rangda */
+}
+
+/* Kirish matni va ro'yxat */
+.intro-text {
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.bold-red {
+    color: red;
+    font-weight: bold;
+}
+
+.section-animals h2 {
+    color: #2b5115; /* To'q yashil */
+    font-size: 22px;
+}
+
+/* Sariq rangli ajratuvchi chiziqlar (Sarlavhalar) */
+.yellow-bar {
+    background-color: #ffff00; /* Yorqin sariq */
+    color: #000;
+    font-weight: bold;
+    text-align: center;
+    padding: 8px;
+    font-size: 18px;
+    margin: 25px 0 15px 0;
+}
+
+/* Rasmlar galereyasi (2 ta rasm yonma-yon) */
+.image-gallery {
+    display: flex;
+    gap: 15px;
+}
+
+.image-gallery img {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    border: 1px solid #ccc;
+}
+
+/* Video bo'limi */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 format uchun */
+    height: 0;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Matn kiritish joyi va So'rovnomalar */
+.green-title {
+    color: #1e5223; /* Yashil matnlar */
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #777;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.radio-group {
+    margin-bottom: 15px;
+}
+
+.radio-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+/* Jo'natish tugmasi */
+.submit-btn {
+    background-color: #6da0db; /* Ko'k rang */
+    color: white;
+    border: none;
+    padding: 10px 40px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #558ac4;
+}
+
+/* Jadval stillari */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.info-table th, .info-table td {
+    border: 1px solid #fff; /* Oq chiziqli chegaralar */
+    padding: 10px;
+    text-align: center;
+}
+
+/* Jadval sarlavha ranglari */
+.th-hayvon {
+    background-color: green;
+    color: white;
+    width: 15%;
+}
+
+.th-fakt {
+    background-color: blue;
+    color: white;
+    width: 85%;
+}
+
+/* Jadval ichidagi qatorlar ranglari */
+.td-red {
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+.td-black {
+    background-color: #0c0f12; /* To'q qora-kulrang */
+    color: white;
+    text-align: center;
+}
